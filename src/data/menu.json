@@ -1,0 +1,30 @@
+{
+  "items": [
+    {
+      "label": "Home",
+      "href": "/",
+      "showCategories": false
+    },
+    {
+      "label": "Eventos",
+      "href": "/blog?cat=eventos",
+      "showCategories": false
+    },
+    {
+      "label": "Negócios",
+      "href": "/blog?cat=negocios"
+    },
+    {
+      "label": "Divulgação",
+      "href": "/blog?cat=divulgacao"
+    },
+    {
+      "label": "Sobre",
+      "href": "/sobre"
+    },
+    {
+      "label": "Contato",
+      "href": "/contato"
+    }
+  ]
+}

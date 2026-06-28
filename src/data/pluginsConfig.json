@@ -1,0 +1,34 @@
+{
+    "googleTag": {
+        "settings": {
+            "orgName": "Credencial Online",
+            "orgLogo": "/images/logo-credencial-online.svg"
+        }
+    },
+    "emailList": {
+        "popup": {
+            "headline": "Inscreva-se na newsletter da Credencial Online",
+            "subheadline": "Receba conteúdos sobre eventos, negócios, divulgação e oportunidades no seu e-mail."
+        },
+        "inline": {
+            "headline": "Receba novas oportunidades",
+            "subheadline": "Conteúdos sobre eventos, negócios e divulgação direto no seu e-mail."
+        }
+    },
+    "ai": {
+        "provider": "openai",
+        "apiKey": "",
+        "openaiApiKey": "",
+        "geminiApiKey": "",
+        "pexelsApiKey": ""
+    },
+    "seo": {
+        "enabled": true,
+        "orgName": "Credencial Online",
+        "orgLogo": "/images/logo-credencial-online.svg",
+        "sameAs": [],
+        "articleSchema": true,
+        "breadcrumbSchema": true,
+        "websiteSchema": true
+    }
+}

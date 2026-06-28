@@ -1,0 +1,32 @@
+{
+  "title": "Política Editorial",
+  "intro": "A Credencial Online (https://www.credencialonline.com.br/) é um portal brasileiro dedicado à divulgação informativa de eventos, negócios, serviços e oportunidades.",
+  "content": [
+    {
+      "title": "1. Independência editorial",
+      "paragraphs": [
+        "Nossa cobertura é orientada pela utilidade para o leitor, pela clareza das informações e pela relevância pública ou comercial da pauta.",
+        "O portal está sob responsabilidade editorial da Redação Credencial Online."
+      ],
+      "items": [
+        "Não permitimos que anunciantes, parceiros comerciais ou grupos de interesse determinem a linha editorial sem identificação adequada.",
+        "Priorizamos temas como eventos, negócios, serviços, lançamentos, divulgação, empreendedorismo e oportunidades locais.",
+        "Conteúdos patrocinados, publicidade e parcerias devem ser identificados com clareza."
+      ]
+    },
+    {
+      "title": "2. Checagem e correções",
+      "paragraphs": [
+        "Buscamos confirmar informações relevantes antes da publicação e corrigir erros identificados com transparência."
+      ]
+    },
+    {
+      "title": "3. Contato editorial",
+      "paragraphs": [
+        "Recebemos sugestões de pauta, pedidos de correção, documentos e feedbacks editoriais.",
+        "Responsável editorial: Redação Credencial Online",
+        "E-mail: contato@credencialonline.com.br"
+      ]
+    }
+  ]
+}

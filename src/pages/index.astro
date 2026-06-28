@@ -1,0 +1,17 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PostsGrid from '../components/PostsGrid.astro';
+import About from '../components/About.astro';
+import { readData } from '../lib/readData';
+
+const home = readData('home.json');
+---
+
+<BaseLayout
+  title="Home"
+  description="Credencial Online publica conteúdos sobre divulgação de eventos, negócios, serviços e oportunidades."
+  image="/images/credencial-hero.svg"
+>
+  <PostsGrid data={home.postsGrid} />
+  <About data={home.about} />
+</BaseLayout>

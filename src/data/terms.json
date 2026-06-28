@@ -1,0 +1,36 @@
+{
+  "title": "Termos de Uso",
+  "intro": "Bem-vindo à Credencial Online (https://www.credencialonline.com.br/). Ao acessar e utilizar este portal, você concorda com estes Termos de Uso.",
+  "content": [
+    {
+      "title": "1. Uso do conteúdo",
+      "paragraphs": [
+        "Textos, imagens, marcas, logotipos, bancos de dados, layouts e materiais publicados no portal pertencem à Credencial Online ou a seus licenciantes, salvo indicação em contrário."
+      ],
+      "items": [
+        "Você pode compartilhar links públicos para nossas páginas.",
+        "Citações curtas devem incluir referência visível à Credencial Online e link para a fonte original.",
+        "É proibida a reprodução integral sem autorização."
+      ]
+    },
+    {
+      "title": "2. Informações sobre eventos e negócios",
+      "paragraphs": [
+        "Conteúdos sobre eventos, empresas, serviços e oportunidades têm finalidade editorial e informativa. Datas, valores, vagas, endereços, programações e condições podem mudar; confirme dados críticos em canais oficiais antes de participar, contratar ou comprar."
+      ]
+    },
+    {
+      "title": "3. Links externos",
+      "paragraphs": [
+        "Links externos podem levar a sites de terceiros, cujos conteúdos, segurança, disponibilidade, políticas e condições comerciais não são controlados pela Credencial Online."
+      ]
+    },
+    {
+      "title": "4. Contato",
+      "paragraphs": [
+        "E-mail de contato: contato@credencialonline.com.br",
+        "Endereço editorial: Brasil"
+      ]
+    }
+  ]
+}

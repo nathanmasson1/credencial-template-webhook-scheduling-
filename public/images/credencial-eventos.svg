@@ -1,0 +1,23 @@
+<svg width="1200" height="720" viewBox="0 0 1200 720" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Agenda de eventos</title>
+  <desc id="desc">Calendário de eventos com palco, credencial e programação.</desc>
+  <rect width="1200" height="720" fill="#F8FBFF"/>
+  <rect x="90" y="78" width="1020" height="564" rx="36" fill="#E0F2FE"/>
+  <rect x="158" y="146" width="520" height="420" rx="28" fill="#FFFFFF"/>
+  <rect x="158" y="146" width="520" height="92" rx="28" fill="#075985"/>
+  <text x="210" y="205" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="38" font-weight="900">Agenda</text>
+  <g fill="#CBD5E1">
+    <rect x="220" y="286" width="88" height="66" rx="14"/>
+    <rect x="344" y="286" width="88" height="66" rx="14"/>
+    <rect x="468" y="286" width="88" height="66" rx="14"/>
+    <rect x="220" y="386" width="88" height="66" rx="14"/>
+    <rect x="344" y="386" width="88" height="66" rx="14"/>
+    <rect x="468" y="386" width="88" height="66" rx="14"/>
+  </g>
+  <rect x="344" y="386" width="88" height="66" rx="14" fill="#F59E0B"/>
+  <rect x="748" y="178" width="250" height="320" rx="30" fill="#0F172A"/>
+  <rect x="798" y="226" width="150" height="198" rx="22" fill="#FFFFFF"/>
+  <circle cx="850" cy="302" r="24" fill="#16A34A"/>
+  <path d="M818 360h94M818 390h64" stroke="#075985" stroke-width="14" stroke-linecap="round"/>
+  <path d="M750 566h250" stroke="#F59E0B" stroke-width="22" stroke-linecap="round"/>
+</svg>

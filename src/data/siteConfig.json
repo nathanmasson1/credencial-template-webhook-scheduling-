@@ -1,0 +1,49 @@
+{
+  "name": "Credencial Online",
+  "description": "Portal brasileiro de divulgação de eventos, negócios, marcas locais e oportunidades para quem quer ser visto com profissionalismo.",
+  "url": "https://www.credencialonline.com.br/",
+  "author": "Redação Credencial Online",
+  "language": "pt-BR",
+  "logo": "/images/logo-credencial-online.svg",
+  "footerLogo": "/images/logo-credencial-online-light.svg",
+  "favicon": "/favicon.svg",
+  "logoMark": "CO",
+  "ctaText": "Divulgar agora",
+  "ctaHref": "/contato",
+  "theme": {
+    "primary": "#075985",
+    "accent": "#f59e0b",
+    "font": "inter",
+    "dark": "#0f172a"
+  },
+  "social": {
+    "instagram": "",
+    "twitter": "",
+    "facebook": "",
+    "pinterest": "",
+    "youtube": ""
+  },
+  "contact": {
+    "email": "contato@credencialonline.com.br",
+    "phone": "",
+    "address": "Brasil",
+    "name": "Redação Credencial Online"
+  },
+  "legal": {
+    "terms_last_updated": "27 de junho de 2026",
+    "privacy_last_updated": "27 de junho de 2026"
+  },
+  "phone": "",
+  "address": "Brasil",
+  "ai": {
+    "openaiKey": ""
+  },
+  "footer": {
+    "copyright": "@2026",
+    "description": "Divulgação clara para eventos, negócios, lançamentos, serviços e iniciativas locais."
+  },
+  "seo": {
+    "title": "Credencial Online",
+    "description": "Credencial Online conecta eventos e negócios ao público certo com conteúdo editorial, vitrines de divulgação e orientação prática para marcas que querem crescer."
+  }
+}
